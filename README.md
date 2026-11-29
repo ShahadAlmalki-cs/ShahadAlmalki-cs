@@ -27,13 +27,13 @@
 
 ---
 
-## <img src="assets/icons/user-round.svg" width="22" height="22" align="absmiddle" alt="" /> من أنا
+## من أنا
 
 خريجة علوم حاسب، تدور مشاريعي حول ثلاثة أمور: **تجربة عربية أصيلة**، و**حلول تخدم حاجة حقيقية**، و**بيانات منظّمة** يقوم عليها التطبيق. أتعلّم بالتطبيق العملي، وأهتم بوضوح الكود وسهولة الاستخدام.
 
 ---
 
-## <img src="assets/icons/layers.svg" width="22" height="22" align="absmiddle" alt="" /> مشاريعي
+## مشاريعي
 
 ### حلول تخدم حاجة حقيقية
 
@@ -130,7 +130,7 @@
 
 ---
 
-## <img src="assets/icons/code-xml.svg" width="22" height="22" align="absmiddle" alt="" /> التقنيات والأدوات
+## التقنيات والأدوات
 
 <div align="center">
 
@@ -152,7 +152,7 @@
 
 ---
 
-## <img src="assets/icons/mail.svg" width="22" height="22" align="absmiddle" alt="" /> تواصل معي
+## تواصل معي
 
 <div align="center">
 
@@ -175,24 +175,24 @@
 ---
 
 <details>
-<summary><img src="assets/icons/languages.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>View English Version</strong></summary>
+<summary><strong>View English Version</strong></summary>
 
 <br>
 
 <div align="center">
 
-### Shahad AlMalki
+### Shahad Almalki
 **Computer Science Graduate | Web Development & Databases**
 
 I build applications that start from a real need, with a clear Arabic-first interface and well-organized data behind it.
 
 </div>
 
-## <img src="assets/icons/user-round.svg" width="22" height="22" align="absmiddle" alt="" /> About Me
+## About Me
 
 A Computer Science graduate whose projects revolve around three things: **authentic Arabic experiences**, **solutions to real needs**, and **well-structured data** behind the application. I learn by building, and I care about clean code and ease of use.
 
-## <img src="assets/icons/layers.svg" width="22" height="22" align="absmiddle" alt="" /> Projects
+## Projects
 
 ### Solutions to real needs
 
@@ -287,7 +287,7 @@ An interactive Arabic tea experience that helps users discover flavors matching 
 </tr>
 </table>
 
-## <img src="assets/icons/code-xml.svg" width="22" height="22" align="absmiddle" alt="" /> Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -295,7 +295,7 @@ An interactive Arabic tea experience that helps users discover flavors matching 
 
 </div>
 
-## <img src="assets/icons/mail.svg" width="22" height="22" align="absmiddle" alt="" /> Get in Touch
+## Get in Touch
 
 <div align="center">
 
