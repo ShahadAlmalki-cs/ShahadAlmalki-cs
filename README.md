@@ -27,13 +27,13 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide:user-round.svg?color=%23526B5D&width=22&height=22" width="22" height="22" align="absmiddle" alt="" /> من أنا
+## <img src="assets/icons/user-round.svg" width="22" height="22" align="absmiddle" alt="" /> من أنا
 
 خريجة علوم حاسب، تدور مشاريعي حول ثلاثة أمور: **تجربة عربية أصيلة**، و**حلول تخدم حاجة حقيقية**، و**بيانات منظّمة** يقوم عليها التطبيق. أتعلّم بالتطبيق العملي، وأهتم بوضوح الكود وسهولة الاستخدام.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:layers.svg?color=%23526B5D&width=22&height=22" width="22" height="22" align="absmiddle" alt="" /> مشاريعي
+## <img src="assets/icons/layers.svg" width="22" height="22" align="absmiddle" alt="" /> مشاريعي
 
 ### حلول تخدم حاجة حقيقية
 
@@ -130,7 +130,7 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide:code-xml.svg?color=%23526B5D&width=22&height=22" width="22" height="22" align="absmiddle" alt="" /> التقنيات والأدوات
+## <img src="assets/icons/code-xml.svg" width="22" height="22" align="absmiddle" alt="" /> التقنيات والأدوات
 
 <div align="center">
 
@@ -152,7 +152,7 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide:mail.svg?color=%23526B5D&width=22&height=22" width="22" height="22" align="absmiddle" alt="" /> تواصل معي
+## <img src="assets/icons/mail.svg" width="22" height="22" align="absmiddle" alt="" /> تواصل معي
 
 <div align="center">
 
@@ -175,7 +175,7 @@
 ---
 
 <details>
-<summary><img src="https://api.iconify.design/lucide:languages.svg?color=%23526B5D&width=18&height=18" width="18" height="18" align="absmiddle" alt="" /> <strong>View English Version</strong></summary>
+<summary><img src="assets/icons/languages.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>View English Version</strong></summary>
 
 <br>
 
@@ -188,11 +188,11 @@ I build applications that start from a real need, with a clear Arabic-first inte
 
 </div>
 
-## <img src="https://api.iconify.design/lucide:user-round.svg?color=%23526B5D&width=22&height=22" width="22" height="22" align="absmiddle" alt="" /> About Me
+## <img src="assets/icons/user-round.svg" width="22" height="22" align="absmiddle" alt="" /> About Me
 
 A Computer Science graduate whose projects revolve around three things: **authentic Arabic experiences**, **solutions to real needs**, and **well-structured data** behind the application. I learn by building, and I care about clean code and ease of use.
 
-## <img src="https://api.iconify.design/lucide:layers.svg?color=%23526B5D&width=22&height=22" width="22" height="22" align="absmiddle" alt="" /> Projects
+## <img src="assets/icons/layers.svg" width="22" height="22" align="absmiddle" alt="" /> Projects
 
 ### Solutions to real needs
 
@@ -287,7 +287,7 @@ An interactive Arabic tea experience that helps users discover flavors matching 
 </tr>
 </table>
 
-## <img src="https://api.iconify.design/lucide:code-xml.svg?color=%23526B5D&width=22&height=22" width="22" height="22" align="absmiddle" alt="" /> Tech Stack
+## <img src="assets/icons/code-xml.svg" width="22" height="22" align="absmiddle" alt="" /> Tech Stack
 
 <div align="center">
 
@@ -295,7 +295,7 @@ An interactive Arabic tea experience that helps users discover flavors matching 
 
 </div>
 
-## <img src="https://api.iconify.design/lucide:mail.svg?color=%23526B5D&width=22&height=22" width="22" height="22" align="absmiddle" alt="" /> Get in Touch
+## <img src="assets/icons/mail.svg" width="22" height="22" align="absmiddle" alt="" /> Get in Touch
 
 <div align="center">
 
