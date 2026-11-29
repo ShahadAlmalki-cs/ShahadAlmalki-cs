@@ -1,14 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=526B5D&height=6" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=526B5D&height=210&section=header&text=Shahad%20AlMalki&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Graduate&descSize=18&descAlignY=58" width="100%" alt="Shahad AlMalki" />
 
-<br><br>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=526B5D&center=true&vCenter=true&width=640&lines=Web+Development+%26+Databases;Building+Arabic-first+digital+experiences;Turning+real+needs+into+working+software" alt="Typing intro" />
 
-# شهد المالكي
+<br>
 
-### مطوّرة برمجيات | Full Stack Developer
+### شهد المالكي
+**خريجة علوم الحاسب | تطوير الويب وقواعد البيانات**
 
-أحوّل الأفكار إلى حلول تقنية عملية، مع الاهتمام بجودة الكود وتجربة المستخدم.
+أبني تطبيقات تنطلق من حاجة حقيقية، بواجهة عربية واضحة وبيانات مرتّبة تقوم عليها.
 
 <br>
 
@@ -26,99 +27,106 @@
 
 ---
 
-## ✳️ نبذة عني
+## ✳️ من أنا
 
-خريجة علوم حاسب شغوفة بتطوير البرمجيات وبناء الحلول التقنية، أمتلك عقلية تحليلية واهتمامًا بتحويل الأفكار إلى مشاريع عملية تعالج احتياجات حقيقية. أحرص على تطوير مهاراتي من خلال التطبيق العملي، وأهتم بجودة الكود، وحل المشكلات، وبناء تطبيقات تجمع بين الكفاءة وسهولة الاستخدام. أبحث عن فرصة مهنية أساهم فيها بمهاراتي، وأتعلم من فريق متخصص، وأنمو كمطوّرة برمجيات قادرة على تقديم قيمة حقيقية.
+خريجة علوم حاسب، تدور مشاريعي حول ثلاثة أمور: **تجربة عربية أصيلة**، و**حلول تخدم حاجة حقيقية**، و**بيانات منظّمة** يقوم عليها التطبيق. أتعلّم بالتطبيق العملي، وأهتم بوضوح الكود وسهولة الاستخدام.
 
 ---
 
 ## ✳️ مشاريعي
 
-مشاريع تجمع بين حل المشكلات، والتجارب التفاعلية، وتطوير حلول تقنية تخدم احتياجات حقيقية.
+### حلول تخدم حاجة حقيقية
 
-<div align="center">
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
 
-### 01 · اتزان | Itizan
+#### اتزان | Itizan
 
-منصة عربية تساعد الشباب على بناء علاقة متوازنة مع التقنية من خلال الأهداف والتحديات اليومية وتتبع التقدم.
+منصة عربية تساعد الشباب على بناء علاقة متوازنة مع التقنية عبر الأهداف والتحديات اليومية وتتبّع التقدم.
 
 `Python` `Flask` `SQLite` `JavaScript`
 
 <a href="https://github.com/ShahadAlmalki-cs/Itizan">
-  <img src="https://img.shields.io/badge/View_Project-526B5D?style=for-the-badge&logo=github&logoColor=white" alt="View Itizan Project" />
+  <img src="https://img.shields.io/badge/View_Project-526B5D?style=flat-square&logo=github&logoColor=white" alt="Itizan" />
 </a>
 
-<br><br>
+</td>
+<td align="center" valign="top" width="33%">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=C7D5C2&height=1" width="70%" />
+#### وجهة | Wijhah
 
-### 02 · وجهة | Wijhah
-
-تطبيق ويب لتوصيل الطلبات داخل الحرم الجامعي، مع حساب رسوم التوصيل وتتبع الطلبات.
+تطبيق ويب لتوصيل الطلبات داخل الحرم الجامعي، مع حساب رسوم التوصيل وتتبّع الطلبات.
 
 `Python` `Flask` `SQLAlchemy` `JavaScript`
 
 <a href="https://github.com/ShahadAlmalki-cs/Wijhah">
-  <img src="https://img.shields.io/badge/View_Project-526B5D?style=for-the-badge&logo=github&logoColor=white" alt="View Wijhah Project" />
+  <img src="https://img.shields.io/badge/View_Project-526B5D?style=flat-square&logo=github&logoColor=white" alt="Wijhah" />
 </a>
 
-<br><br>
+</td>
+<td align="center" valign="top" width="33%">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=C7D5C2&height=1" width="70%" />
+#### CAPSULE
 
-### 03 · أنواء | Anwaa
+مشروع تخرج يوظّف الذكاء الاصطناعي للمساعدة في التعرّف على الأدوية ودعم السلامة الدوائية.
+**دوري:** قواعد البيانات وهندسة البيانات.
+
+`SQLite` `CSV` `Database Design`
+
+<a href="https://github.com/ShahadAlmalki-cs/CAPSULE">
+  <img src="https://img.shields.io/badge/View_Project-526B5D?style=flat-square&logo=github&logoColor=white" alt="CAPSULE" />
+</a>
+
+</td>
+</tr>
+</table>
+
+### تجارب عربية تفاعلية
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+
+#### أنواء | Anwaa
 
 دليل تفاعلي للأنواء والفلك التقليدي العربي، يربط المواسم بالزراعة والسماء والطقس.
 
 `HTML` `CSS` `JavaScript` `Canvas`
 
 <a href="https://github.com/ShahadAlmalki-cs/anwaa">
-  <img src="https://img.shields.io/badge/View_Project-526B5D?style=for-the-badge&logo=github&logoColor=white" alt="View Anwaa Project" />
+  <img src="https://img.shields.io/badge/View_Project-526B5D?style=flat-square&logo=github&logoColor=white" alt="Anwaa" />
 </a>
 
-<br><br>
+</td>
+<td align="center" valign="top" width="33%">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=C7D5C2&height=1" width="70%" />
+#### Untranslatable Emotions
 
-### 04 · CAPSULE
-
-مشروع تخرج يوظّف الذكاء الاصطناعي للمساعدة في التعرّف على الأدوية ودعم السلامة الدوائية.
-
-`AI` `Software Development`
-
-<a href="https://github.com/ShahadAlmalki-cs/CAPSULE">
-  <img src="https://img.shields.io/badge/View_Project-526B5D?style=for-the-badge&logo=github&logoColor=white" alt="View CAPSULE Project" />
-</a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=C7D5C2&height=1" width="70%" />
-
-### 05 · Untranslatable Emotions
-
-معرض رقمي يستكشف الكلمات التي تعبّر عن مشاعر يصعب ترجمتها، مع سياقاتها ونطقها وبطاقات قابلة للمشاركة.
+معرض رقمي يستكشف كلمات تعبّر عن مشاعر يصعب ترجمتها، مع سياقاتها ونطقها وبطاقات قابلة للمشاركة.
 
 `HTML` `CSS` `JavaScript` `Canvas`
 
 <a href="https://github.com/ShahadAlmalki-cs/Untranslatable_emotions">
-  <img src="https://img.shields.io/badge/View_Project-526B5D?style=for-the-badge&logo=github&logoColor=white" alt="View Untranslatable Emotions Project" />
+  <img src="https://img.shields.io/badge/View_Project-526B5D?style=flat-square&logo=github&logoColor=white" alt="Untranslatable Emotions" />
 </a>
 
-<br><br>
+</td>
+<td align="center" valign="top" width="33%">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=C7D5C2&height=1" width="70%" />
-
-### 06 · TeaWeb
+#### TeaWeb
 
 تجربة عربية تفاعلية لاكتشاف نكهات الشاي المناسبة للمزاج من خلال اختبار بسيط.
 
 `HTML` `CSS` `JavaScript`
 
 <a href="https://github.com/ShahadAlmalki-cs/TeaWeb">
-  <img src="https://img.shields.io/badge/View_Project-526B5D?style=for-the-badge&logo=github&logoColor=white" alt="View TeaWeb Project" />
+  <img src="https://img.shields.io/badge/View_Project-526B5D?style=flat-square&logo=github&logoColor=white" alt="TeaWeb" />
 </a>
 
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -130,25 +138,17 @@
 
 <br><br>
 
-![Python](https://img.shields.io/badge/Python-526B5D?style=flat-square\&logo=python\&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-526B5D?style=flat-square\&logo=flask\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-526B5D?style=flat-square\&logo=javascript\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-526B5D?style=flat-square\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-526B5D?style=flat-square\&logo=css3\&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-526B5D?style=flat-square\&logo=sqlite\&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-526B5D?style=flat-square\&logo=sqlalchemy\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-526B5D?style=flat-square\&logo=git\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-526B5D?style=flat-square\&logo=githubactions\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-526B5D?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-526B5D?style=flat-square&logo=flask&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-526B5D?style=flat-square&logo=javascript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-526B5D?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-526B5D?style=flat-square&logo=css3&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-526B5D?style=flat-square&logo=sqlite&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-526B5D?style=flat-square&logo=sqlalchemy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-526B5D?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-526B5D?style=flat-square&logo=githubactions&logoColor=white)
 
 </div>
-
-أطوّر مهاراتي في بناء تطبيقات الويب، وتصميم واجهات المستخدم، وتطوير الخلفيات، وإدارة قواعد البيانات، واختبار البرمجيات من خلال التطبيق العملي والمشاريع.
-
----
-
-## ✳️ ما أبحث عنه
-
-أتطلع إلى فرصة مهنية في تطوير البرمجيات أستطيع من خلالها توظيف مهاراتي، والمساهمة في بناء منتجات تقنية مفيدة، والتعلم من فريق متخصص، والاستمرار في النمو كمطوّرة.
 
 ---
 
@@ -156,6 +156,7 @@
 
 <div align="center">
 
+أبحث عن فرصة في تطوير البرمجيات أساهم فيها بمهاراتي وأتعلّم من فريق متخصص.
 **لديك فرصة مهنية أو مشروع تقني؟ يسعدني التواصل معك.**
 
 <br>
@@ -167,11 +168,7 @@
   <img src="https://img.shields.io/badge/Connect_on_LinkedIn-526B5D?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
 </a>
 
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=526B5D&height=2" width="60%" />
-
-<sub>صُنع بشغف وفضول تقني.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=526B5D&height=100&section=footer" width="100%" alt="" />
 
 </div>
 
@@ -184,123 +181,111 @@
 
 <div align="center">
 
-# Shahad AlMalki
+### Shahad AlMalki
+**Computer Science Graduate | Web Development & Databases**
 
-### Full Stack Developer
-
-I turn ideas into practical technical solutions, with a focus on code quality and user experience.
-
-<br>
-
-<a href="https://github.com/ShahadAlmalki-cs">
-  <img src="https://img.shields.io/badge/GitHub-526B5D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/shahad-almalkics">
-  <img src="https://img.shields.io/badge/LinkedIn-526B5D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:shahadalmalkics@gmail.com">
-  <img src="https://img.shields.io/badge/Email-526B5D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+I build applications that start from a real need, with a clear Arabic-first interface and well-organized data behind it.
 
 </div>
 
----
-
 ## ✳️ About Me
 
-A Computer Science graduate passionate about software development and building technical solutions. I have an analytical mindset and a strong interest in turning ideas into practical projects that address real needs. I continuously develop my skills through hands-on practice, with a focus on code quality, problem-solving, and building applications that combine efficiency with ease of use. I am seeking a professional opportunity where I can contribute my skills, learn from an experienced team, and grow as a software developer who delivers meaningful value.
-
----
+A Computer Science graduate whose projects revolve around three things: **authentic Arabic experiences**, **solutions to real needs**, and **well-structured data** behind the application. I learn by building, and I care about clean code and ease of use.
 
 ## ✳️ Projects
 
-I enjoy building projects that combine problem-solving, thoughtful user experiences, and practical technology.
+### Solutions to real needs
 
-<div align="center">
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
 
-### 01 · Itizan | اتزان
+#### Itizan | اتزان
 
 An Arabic-first digital wellbeing platform that helps young people build a healthier relationship with technology through goals, daily challenges, and progress tracking.
 
 `Python` `Flask` `SQLite` `JavaScript`
 
 <a href="https://github.com/ShahadAlmalki-cs/Itizan">
-  <img src="https://img.shields.io/badge/View_Project-526B5D?style=for-the-badge&logo=github&logoColor=white" alt="View Itizan Project" />
+  <img src="https://img.shields.io/badge/View_Project-526B5D?style=flat-square&logo=github&logoColor=white" alt="Itizan" />
 </a>
 
-<br><br>
+</td>
+<td align="center" valign="top" width="33%">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=C7D5C2&height=1" width="70%" />
+#### Wijhah | وجهة
 
-### 02 · Wijhah | وجهة
-
-A campus delivery web application with delivery fee calculation and order tracking for university buildings.
+A campus delivery web application with delivery fee calculation and order tracking across university buildings.
 
 `Python` `Flask` `SQLAlchemy` `JavaScript`
 
 <a href="https://github.com/ShahadAlmalki-cs/Wijhah">
-  <img src="https://img.shields.io/badge/View_Project-526B5D?style=for-the-badge&logo=github&logoColor=white" alt="View Wijhah Project" />
+  <img src="https://img.shields.io/badge/View_Project-526B5D?style=flat-square&logo=github&logoColor=white" alt="Wijhah" />
 </a>
 
-<br><br>
+</td>
+<td align="center" valign="top" width="33%">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=C7D5C2&height=1" width="70%" />
+#### CAPSULE
 
-### 03 · Anwaa | أنواء
+A capstone project using AI to support medication identification and medication safety.
+**My role:** Database & Data Engineering.
+
+`SQLite` `CSV` `Database Design`
+
+<a href="https://github.com/ShahadAlmalki-cs/CAPSULE">
+  <img src="https://img.shields.io/badge/View_Project-526B5D?style=flat-square&logo=github&logoColor=white" alt="CAPSULE" />
+</a>
+
+</td>
+</tr>
+</table>
+
+### Interactive Arabic experiences
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+
+#### Anwaa | أنواء
 
 An interactive guide to traditional Arabian astronomy, connecting seasonal cycles with agriculture, the sky, and weather.
 
 `HTML` `CSS` `JavaScript` `Canvas`
 
 <a href="https://github.com/ShahadAlmalki-cs/anwaa">
-  <img src="https://img.shields.io/badge/View_Project-526B5D?style=for-the-badge&logo=github&logoColor=white" alt="View Anwaa Project" />
+  <img src="https://img.shields.io/badge/View_Project-526B5D?style=flat-square&logo=github&logoColor=white" alt="Anwaa" />
 </a>
 
-<br><br>
+</td>
+<td align="center" valign="top" width="33%">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=C7D5C2&height=1" width="70%" />
+#### Untranslatable Emotions
 
-### 04 · CAPSULE
-
-A capstone project using AI to support medication identification and medication safety.
-
-`AI` `Software Development`
-
-<a href="https://github.com/ShahadAlmalki-cs/CAPSULE">
-  <img src="https://img.shields.io/badge/View_Project-526B5D?style=for-the-badge&logo=github&logoColor=white" alt="View CAPSULE Project" />
-</a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=C7D5C2&height=1" width="70%" />
-
-### 05 · Untranslatable Emotions
-
-A digital exhibition exploring words for emotions that are difficult to translate, featuring pronunciation, context, and shareable cards.
+A digital exhibition exploring words for emotions that are hard to translate, with pronunciation, context, and shareable cards.
 
 `HTML` `CSS` `JavaScript` `Canvas`
 
 <a href="https://github.com/ShahadAlmalki-cs/Untranslatable_emotions">
-  <img src="https://img.shields.io/badge/View_Project-526B5D?style=for-the-badge&logo=github&logoColor=white" alt="View Untranslatable Emotions Project" />
+  <img src="https://img.shields.io/badge/View_Project-526B5D?style=flat-square&logo=github&logoColor=white" alt="Untranslatable Emotions" />
 </a>
 
-<br><br>
+</td>
+<td align="center" valign="top" width="33%">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=C7D5C2&height=1" width="70%" />
-
-### 06 · TeaWeb
+#### TeaWeb
 
 An interactive Arabic tea experience that helps users discover flavors matching their mood through a simple quiz.
 
 `HTML` `CSS` `JavaScript`
 
 <a href="https://github.com/ShahadAlmalki-cs/TeaWeb">
-  <img src="https://img.shields.io/badge/View_Project-526B5D?style=for-the-badge&logo=github&logoColor=white" alt="View TeaWeb Project" />
+  <img src="https://img.shields.io/badge/View_Project-526B5D?style=flat-square&logo=github&logoColor=white" alt="TeaWeb" />
 </a>
 
-</div>
-
----
+</td>
+</tr>
+</table>
 
 ## ✳️ Tech Stack
 
@@ -308,34 +293,13 @@ An interactive Arabic tea experience that helps users discover flavors matching 
 
 <img src="https://skillicons.dev/icons?i=python,flask,html,css,js,sqlite,git,github&theme=light" alt="Tech Stack" />
 
-<br><br>
-
-![Python](https://img.shields.io/badge/Python-526B5D?style=flat-square\&logo=python\&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-526B5D?style=flat-square\&logo=flask\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-526B5D?style=flat-square\&logo=javascript\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-526B5D?style=flat-square\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-526B5D?style=flat-square\&logo=css3\&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-526B5D?style=flat-square\&logo=sqlite\&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-526B5D?style=flat-square\&logo=sqlalchemy\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-526B5D?style=flat-square\&logo=git\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-526B5D?style=flat-square\&logo=githubactions\&logoColor=white)
-
 </div>
-
-I am continuously developing my skills in web application development, user interface design, backend development, database management, and software testing through hands-on projects.
-
----
-
-## ✳️ Career Goals
-
-I am looking for a software development opportunity where I can apply my skills, contribute to building useful technical products, learn from an experienced team, and continue growing as a developer.
-
----
 
 ## ✳️ Get in Touch
 
 <div align="center">
 
+I'm looking for a software development opportunity where I can contribute my skills and learn from an experienced team.
 **Have a professional opportunity or a technical project? I'd love to connect.**
 
 <br>
@@ -346,12 +310,6 @@ I am looking for a software development opportunity where I can apply my skills,
 <a href="https://www.linkedin.com/in/shahad-almalkics">
   <img src="https://img.shields.io/badge/Connect_on_LinkedIn-526B5D?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
 </a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=526B5D&height=2" width="60%" />
-
-<sub>Built with curiosity and purpose.</sub>
 
 </div>
 
