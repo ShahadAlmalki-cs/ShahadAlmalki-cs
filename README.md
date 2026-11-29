@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=526B5D&height=210&section=header&text=Shahad%20AlMalki&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Graduate&descSize=18&descAlignY=58" width="100%" alt="Shahad AlMalki" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=526B5D&height=210&section=header&text=Shahad%20AlMalki&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Graduate&descSize=18&descAlignY=58" width="100%" alt="Shahad Almalki" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=526B5D&center=true&vCenter=true&width=640&lines=Web+Development+%26+Databases;Building+Arabic-first+digital+experiences;Turning+real+needs+into+working+software" alt="Typing intro" />
 
